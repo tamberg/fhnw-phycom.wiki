@@ -14,6 +14,16 @@
 #### Language
 * https://www.arduino.cc/reference/en/
 
+### CircuitPython
+#### Download
+* https://circuitpython.org/board/feather_m4_express/
+
+#### Libraries
+* https://circuitpython.org/libraries
+
+#### Docs
+* https://docs.circuitpython.org/
+
 ## Pinout
 * https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/078/438/original/arduino_compatibles_Feather_M4_Page.png?1563811044"/>
