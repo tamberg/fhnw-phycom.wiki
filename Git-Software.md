@@ -31,9 +31,9 @@ Work in private, add us as collaborators, to share.
 ### Update your repository
 Update your private copy of our repository (weekly).
 * Open your repository directory in a terminal, e.g.
-
+    ```
     $ cd fhnw-phycom-YOUR_GITHUB_USER
-
+    ```
 * Use git to add upstream (once), fetch and merge.
     ```
     $ git remote add upstream git@github.com:\
