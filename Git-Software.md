@@ -35,7 +35,9 @@ Update your private copy of our repository (weekly).
     $ cd fhnw-phycom-YOUR_GITHUB_USER
 
 * Use git to add upstream (once), fetch and merge.
-```$ git remote add upstream git@github.com:\
+```
+$ git remote add upstream git@github.com:\
 tamberg/fhnw-phycom.git && git remote -v
 $ git fetch upstream && git checkout main
-$ git merge upstream/main --allow-un<TAB>```
+$ git merge upstream/main --allow-un<TAB>
+```
