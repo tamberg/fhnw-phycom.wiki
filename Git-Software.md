@@ -2,8 +2,7 @@
 * https://git-scm.com/install/
 
 ## Use the course repository
-- The course repository is a template.
-- It requires this specific workflow.
+- The course repository is a template, which requires this specific workflow.
 
 ### Copy the course repository
 Get a private copy of our repository (do not fork it).
