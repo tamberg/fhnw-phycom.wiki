@@ -1,7 +1,11 @@
 ## Install the git software
 * https://git-scm.com/install/
 
-## Copy the course repository
+## Use the course repository
+- The course repository is a template.
+- It requires this specific workflow.
+
+### Copy the course repository
 Get a private copy of our repository (do not fork it).
 - Click Use this template > Create new repository.
 - Name it fhnw-phycom-YOUR_GITHUB_USER
@@ -29,5 +33,3 @@ $ git remote add upstream git@github.com:\
 tamberg/fhnw-phycom.git && git remote -v
 $ git fetch upstream && git checkout main
 $ git merge upstream/main --allow-un<TAB>
-
-## Resources
