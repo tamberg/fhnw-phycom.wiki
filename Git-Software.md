@@ -7,13 +7,12 @@
 
 ### Copy the course repository
 Get a private copy of our repository (do not fork it).
-- Click Use this template > Create new repository.
-- Name it fhnw-phycom-YOUR_GITHUB_USER
-- Set visibility to Private > Create repository.
-- Use git to clone your private repository (not ours)
-
-    $ git clone git@github.com:YOUR_GITHUB_USER/\
-    fhnw-phycom-YOUR_GITHUB_USER.git
+* Click Use this template > Create new repository.
+* Name it fhnw-phycom-YOUR_GITHUB_USER
+* Set visibility to Private > Create repository.
+* Use git to clone your private repository (not ours)
+$ git clone git@github.com:YOUR_GITHUB_USER/\
+fhnw-phycom-YOUR_GITHUB_USER.git
 
 ### Use your private repository
 Work in private, add us as collaborators, to share.
